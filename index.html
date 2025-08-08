@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Show do Milhão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div id="tela-inicial">
+      <h1>Show do Milhão</h1>
+      <button onclick="iniciarJogo()">Iniciar Jogo</button>
+    </div>
+
+    <div id="jogo" class="hidden">
+      <h2 id="pergunta-titulo">Pergunta</h2>
+      <ul id="opcoes">
+        <!-- Botões das respostas gerados via JS -->
+      </ul>
+      <div id="premio">Prêmio: R$ 0</div>
+      <div id="mensagem"></div>
+      <button id="proxima" class="hidden" onclick="proximaPergunta()">Próxima Pergunta</button>
+    </div>
+
+    <div id="fim-jogo" class="hidden">
+      <h2>Fim de jogo!</h2>
+      <p id="resultado-final"></p>
+      <button onclick="reiniciarJogo()">Jogar Novamente</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
